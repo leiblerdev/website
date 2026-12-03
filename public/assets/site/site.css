@@ -314,7 +314,8 @@ canvas.px{display:block;width:100%;height:100%;image-rendering:pixelated;image-r
 .mcard .num{font-family:var(--head);font-weight:300;font-size:52px;letter-spacing:-.03em;line-height:1;margin-bottom:8px;font-variant-numeric:tabular-nums}
 .person{display:grid;grid-template-columns:.8fr 1.2fr;gap:12px}
 .person-l{padding:44px 36px;border-radius:16px;background:var(--panel);box-shadow:0 0 0 1px var(--line);display:flex;flex-direction:column}
-.person-l h2{margin-bottom:6px}
+.person-l h2,.person-l h1{margin-bottom:6px}
+.person-l h1{font-size:clamp(36px,3.8vw,56px);letter-spacing:-.025em;line-height:1.04}
 .person-l .role{color:var(--sky);margin-bottom:24px;font-weight:500}
 .person-l p{color:var(--muted);font-size:17px;margin-bottom:34px}
 .person-l .btns{margin-top:auto}
@@ -423,4 +424,9 @@ canvas.px{display:block;width:100%;height:100%;image-rendering:pixelated;image-r
   .person-r{order:-1;min-height:360px}
 }
 
+/* faq */
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 64px;max-width:1000px;margin:0 auto}
+.faq h3{font-size:22px;margin-bottom:8px}
+.faq p{color:var(--muted)}
+@media (max-width:960px){.faq{grid-template-columns:1fr;gap:30px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.001ms!important}}

@@ -669,7 +669,7 @@
   })();
 
   /* ---------- reveals ---------- */
-  const sel = '.mq, .insts li, .sec-head > *, .split-head > *, .frame, .hacc, .gcard, .gnote, .ill, .feats li, .yours .pill-wide, .cta, .code-card, .mcard, .person-l, .person-r, .foot-top > *, .foot-meta';
+  const sel = '.mq, .insts li, .faq-item, .sec-head > *, .split-head > *, .frame, .hacc, .gcard, .gnote, .ill, .feats li, .yours .pill-wide, .cta, .code-card, .mcard, .person-l, .person-r, .foot-top > *, .foot-meta';
   gsap.set(sel, { opacity: 0 });
   ScrollTrigger.batch(sel, { start: 'top 90%', once: true, onEnter: els => gsap.fromTo(els, { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 1.2, stagger: .08, ease: 'expo.out' }) });
 

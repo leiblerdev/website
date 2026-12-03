@@ -37,13 +37,13 @@ Frontier models are trained for everyone, because serving everyone is how fronti
 
 ## Questions
 
-- Q: What is leibler? A: A data lab. We post-train small models on your data that beat the frontier on your tasks.
-- Q: Why not just use a frontier model? A: It's built for everyone. Yours is 10 to 100 times smaller, so it's cheaper, faster and more accurate on your work.
-- Q: What is Kullback? A: Our open source agent. It writes the eval, generates the training data and trains the model. Apache-2.0.
-- Q: Why trust synthetic data? A: It's built from your traces, knowledge graph and agent code, and every task is checked before it's used.
-- Q: Does my data leave my account? A: No. The model is yours to keep.
-- Q: How long does it take? A: Eval in 48 hours. A hosted model in about a week.
-- Q: Who is behind leibler? A: Krrish Agarwalla, a post-training researcher at Stanford and LMU Munich.
+- Q: What is leibler? A: leibler trains a small AI model on your agent's own task, so it does that task better, faster and for a tenth of the cost of a big model. The model is yours to keep.
+- Q: Why not just use a big frontier model? A: Big models are built to do everything. A small model trained on your task is about ten times cheaper to run and twenty times faster. On a real support task it scored 86 out of 100, against 64 for GPT-6 Sol.
+- Q: What do I need to share? A: Your agent's logs and help docs, plus code if you like. There is nothing new to build.
+- Q: What is Kullback? A: Kullback is our open-source agent, Apache-2.0 on GitHub. It copies your agent's setup from its logs, writes tests from real tasks, trains your model and checks it again whenever a new top model comes out.
+- Q: Does my data leave my account? A: No. Training happens in your own account, and you can download the model or run it anywhere you like.
+- Q: How long does it take? A: The first test is free and takes 48 hours. Your own model is ready in about a week.
+- Q: Who is behind leibler? A: Krrish Agarwalla, who researches training AI models for specific jobs at Stanford and LMU Munich.
 
 ## Pages
 
@@ -59,4 +59,4 @@ Frontier models are trained for everyone, because serving everyone is how fronti
 
 - [llms.txt](https://www.leibler.dev/llms.txt): this file.
 
-Last updated: 2026-10-18
+Last updated: 2026-12-03
