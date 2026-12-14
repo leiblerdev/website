@@ -1,4 +1,4 @@
-# leibler.dev
+# leibler.ai
 
 Static site, no build step. Everything Vercel serves is under `public/`; everything else is tooling.
 

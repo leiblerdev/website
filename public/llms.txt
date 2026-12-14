@@ -1,6 +1,6 @@
 # leibler
 
-> leibler (leibler.dev, from Kullback-Leibler) is a data lab that helps companies own their intelligence. It post-trains a specialised model on the company's proprietary data and on synthetic data that matches its real-world tasks, so the model beats the frontier on speed, cost and accuracy for that company's work. The models are built by Kullback, leibler's open source agent. On the example agent on the home page, measured against GPT-6 Sol at one million tickets a month, the trained model costs one tenth as much, has one twentieth the latency and is 35 percent more accurate.
+> leibler (leibler.ai, from Kullback-Leibler) is a data lab that helps companies own their intelligence. It post-trains a specialised model on the company's proprietary data and on synthetic data that matches its real-world tasks, so the model beats the frontier on speed, cost and accuracy for that company's work. The models are built by Kullback, leibler's open source agent. On the example agent on the home page, measured against GPT-6 Sol at one million tickets a month, the trained model costs one tenth as much, has one twentieth the latency and is 35 percent more accurate.
 
 Frontier models are trained for everyone, because serving everyone is how frontier labs make their revenue. A company's agent does one thing, the same task a million times a month, and needs depth, not breadth. A post-trained 9B to 27B model is 10 to 100 times smaller than the frontier, so it runs on cheaper GPUs, handles more traffic and replies faster. The customer never touches a GPU.
 
@@ -23,7 +23,7 @@ Frontier models are trained for everyone, because serving everyone is how fronti
 - Worked example on the home page: an online furniture shop runs a support agent on its inbox, in four steps (email arrives; look up the customer and check the order exists; read the situation, so a loyal customer gets an instant refund and anyone else is offered a replacement first; draft the reply), one million times a month. On a frontier model it costs $48,000 a month, takes 4.0 s per reply and scores 64 of 100 on the shop's tickets. The trained model, refund-v1, costs $4,800 a month, takes 0.2 s per reply and scores 86 of 100.
 - How to start: bring one workflow. leibler evaluates it against the frontier for free. Evaluation in 48 hours, a hosted model in about a week.
 - Open source: Kullback (https://github.com/leiblerdev/kullback) is Apache-2.0. Pull requests are welcome; the maintainer reviews every one. Its environments are on Hugging Face (https://huggingface.co/leibler).
-- Founder: Krrish Agarwalla (krrish@leibler.dev). Krrish researches post-training models for chip design with Dr. Amin Arbabian at Stanford, and mathematical reasoning with Dr. Hinrich Schütze at LMU Munich. The method comes from the research.
+- Founder: Krrish Agarwalla (krrish@leibler.ai). Krrish researches post-training models for chip design with Dr. Amin Arbabian at Stanford, and mathematical reasoning with Dr. Hinrich Schütze at LMU Munich. The method comes from the research.
 
 ## Glossary
 
@@ -47,9 +47,9 @@ Frontier models are trained for everyone, because serving everyone is how fronti
 
 ## Pages
 
-- [Home](https://www.leibler.dev/): what leibler does, a worked agent example, and a demo of Kullback building and hosting a model.
-- [Kullback](https://www.leibler.dev/kullback): the open source agent behind leibler, the loop of three agents, what a week of traces turns into, and how a person reviews its work.
-- [Team](https://www.leibler.dev/team): who is behind leibler.
+- [Home](https://www.leibler.ai/): what leibler does, a worked agent example, and a demo of Kullback building and hosting a model.
+- [Kullback](https://www.leibler.ai/kullback): the open source agent behind leibler, the loop of three agents, what a week of traces turns into, and how a person reviews its work.
+- [Team](https://www.leibler.ai/team): who is behind leibler.
 - [Kullback on GitHub](https://github.com/leiblerdev/kullback): the source, Apache-2.0.
 - [Hugging Face](https://huggingface.co/leibler): Kullback's environments.
 - [Book a call](https://cal.com/krrish-agarwalla/30min): a call with the founder.
@@ -57,6 +57,6 @@ Frontier models are trained for everyone, because serving everyone is how fronti
 
 ## Optional
 
-- [llms.txt](https://www.leibler.dev/llms.txt): this file.
+- [llms.txt](https://www.leibler.ai/llms.txt): this file.
 
 Last updated: 2026-12-03
