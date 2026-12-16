@@ -452,3 +452,4 @@ canvas.px{display:block;width:100%;height:100%;image-rendering:pixelated;image-r
 .post:hover{transform:translateY(-4px);box-shadow:0 0 0 1px rgba(232,239,234,.3)}
 .post p{color:var(--muted);font-size:15px;margin-top:auto}
 @media(max-width:900px){.case,.quotes,.posts{grid-template-columns:1fr}.case{padding:26px}.pl-row{gap:22px;justify-content:flex-start}}
+.pl i{display:inline-block;width:10px;height:10px;background:currentColor;margin-right:10px;transform:rotate(45deg) scale(.8);vertical-align:-1px}
